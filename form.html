@@ -179,7 +179,7 @@
                     <div class="form-group">
                         <label for="password">Пароль *</label>
                         <input type="password"
-                               id="password"
+                               aria-describedby="password-error" id="password"
                                name="password"
                                placeholder="Придумайте пароль"
                                minlength="8"
@@ -190,19 +190,19 @@
                             Минимум 8 символов, одна цифра
                             и одна заглавная буква.
                         </small>
-                        <small class="error"></small>
+                        <small id="password-error" role="status" class="error"></small>
                     </div>
                     <div class="form-group">
                         <label for="repeat-password">Подтвердите пароль *</label>
                         <input type="password"
-                               id="repeat-password"
+                               aria-describedby="repeat-error" id="repeat-password"
                                name="repeat-password"
                                placeholder="Повторите пароль"
                                minlength="8"
                                maxlength="100"
                                autocomplete="new-password"
                                required>
-                        <small class="error"></small>
+                        <small id="repeat-error" role="status" class="error"></small>
                     </div>
                 </div>
             </fieldset>
@@ -217,7 +217,7 @@
                 <small class="error"></small>
             </div>
             <div class="form-buttons">
-                <button type="button" id="register-button">Зарегистрироваться</button>
+                <button type="submit" id="register-button">Зарегистрироваться</button>
                 <button type="reset">Очистить</button>
             </div>
         </form>
@@ -236,7 +236,7 @@
                 Категория:
                 <span id="result-category"></span>
             </p>
-            <a href="index.html" class="button">Вернуться на главную</a>
+            <button type="button" id="edit-form">Заполнить заново</button> <a href="index.html" class="button">Вернуться на главную</a>
         </section>
         <section class="survey">
             <h2>Ваши предпочтения в кино</h2>
@@ -244,7 +244,7 @@
                 Расскажите о своих интересах,
                 чтобы мы могли подобрать фильмы для вас.
             </p>
-            <form id="survey">
+            <form id="survey" method="post">
                 <fieldset>
                     <legend>Любимые фильмы и актёры</legend>
                     <div class="form-grid">
@@ -430,7 +430,7 @@
                     </div>
                 </fieldset>
                 <div class="form-buttons">
-                    <button type="button" id="survey-button">Проверить анкету</button>
+                    <button type="submit" id="survey-button">Проверить анкету</button><output id="survey-status" role="status"></output>
                     <button type="reset">Очистить</button>
                 </div>
             </form>
