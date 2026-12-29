@@ -453,3 +453,5 @@ input[type="file"]::file-selector-button {
 [hidden]{display:none!important}
 nav ul{flex-wrap:wrap;justify-content:center}
 @media(max-width:960px){header,footer{flex-direction:column;padding:20px;gap:18px}nav ul{gap:15px}nav a{font-size:16px}.hero{padding:28px}.hero h1{font-size:clamp(32px,8vw,52px)}fieldset,input,select,textarea{min-width:0;max-width:100%}}
+
+.card{border-top:3px solid #ff0026;border-radius:16px}.card:hover{background:#262632}
