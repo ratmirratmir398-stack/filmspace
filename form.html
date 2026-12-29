@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>FilmSpace — Регистрация</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">Film<span>Space</span></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="form.html">Регистрация</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="form-page">
+        <h1>Регистрация</h1>
+        <p>Создай аккаунт и открой для себя мир кино</p>
+        <p>* Обязательные поля</p>
+        <form id="registration" method="post">
+            <fieldset>
+                <legend>Личные данные</legend>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="surname">Фамилия *</label>
+                        <input type="text"
+                               id="surname"
+                               name="surname"
+                               placeholder="Введите фамилию"
+                               minlength="2"
+                               maxlength="40"
+                               autocomplete="family-name"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="firstname">Имя *</label>
+                        <input type="text"
+                               id="firstname"
+                               name="firstname"
+                               placeholder="Введите имя"
+                               minlength="2"
+                               maxlength="30"
+                               autocomplete="given-name"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="birthday">Дата рождения *</label>
+                        <input type="date"
+                               id="birthday"
+                               name="birthday"
+                               autocomplete="bday"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Пол</label>
+                        <select id="gender" name="gender">
+                            <option value="">Не указывать</option>
+                            <option value="male">Мужской</option>
+                            <option value="female">Женский</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Контактная информация</legend>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="email">Электронная почта *</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="example@gmail.com"
+                               autocomplete="email"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Номер телефона *</label>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="+77001234567"
+                               pattern="\+?[0-9]{10,15}"
+                               autocomplete="tel"
+                               title="Введите от 10 до 15 цифр без пробелов"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Страна проживания *</label>
+                        <select id="country"
+                                name="country"
+                                required>
+                            <option value="">Выберите страну</option>
+                            <option value="kz">Казахстан</option>
+                            <option value="ru">Россия</option>
+                            <option value="by">Беларусь</option>
+                            <option value="uz">Узбекистан</option>
+                            <option value="kg">Кыргызстан</option>
+                            <option value="az">Азербайджан</option>
+                            <option value="am">Армения</option>
+                            <option value="other">Другая страна</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">Город *</label>
+                        <input type="text"
+                               id="city"
+                               name="city"
+                               placeholder="Введите город"
+                               minlength="2"
+                               maxlength="50"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Данные учётной записи</legend>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="username">Никнейм *</label>
+                        <input type="text"
+                               id="username"
+                               name="username"
+                               placeholder="Придумайте никнейм"
+                               minlength="3"
+                               maxlength="20"
+                               autocomplete="username"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Категория пользователя *</label>
+                        <select id="category"
+                                name="category"
+                                required>
+                            <option value="">Выберите категорию</option>
+                            <option value="viewer">Зритель</option>
+                            <option value="fan">Киноман</option>
+                            <option value="critic">Кинокритик</option>
+                            <option value="blogger">Киноблогер</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Пароль *</label>
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               placeholder="Придумайте пароль"
+                               minlength="8"
+                               maxlength="100"
+                               autocomplete="new-password"
+                               required>
+                        <small class="hint">
+                            Минимум 8 символов, одна цифра
+                            и одна заглавная буква.
+                        </small>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="repeat-password">Подтвердите пароль *</label>
+                        <input type="password"
+                               id="repeat-password"
+                               name="repeat-password"
+                               placeholder="Повторите пароль"
+                               minlength="8"
+                               maxlength="100"
+                               autocomplete="new-password"
+                               required>
+                        <small class="error"></small>
+                    </div>
+                </div>
+            </fieldset>
+            <div class="rules">
+                <label for="rules">
+                    <input type="checkbox"
+                           id="rules"
+                           name="rules"
+                           required>
+                    Я согласен с правилами сайта *
+                </label>
+                <small class="error"></small>
+            </div>
+            <div class="form-buttons">
+                <button type="button" id="register-button">Зарегистрироваться</button>
+                <button type="reset">Очистить</button>
+            </div>
+        </form>
+        <section id="success" hidden>
+            <h2>Регистрация прошла успешно!</h2>
+            <p>Добро пожаловать в FilmSpace!</p>
+            <p>
+                Имя:
+                <span id="result-name"></span>
+            </p>
+            <p>
+                Электронная почта:
+                <span id="result-email"></span>
+            </p>
+            <p>
+                Категория:
+                <span id="result-category"></span>
+            </p>
+            <a href="index.html" class="button">Вернуться на главную</a>
+        </section>
+        <section class="survey">
+            <h2>Ваши предпочтения в кино</h2>
+            <p>
+                Расскажите о своих интересах,
+                чтобы мы могли подобрать фильмы для вас.
+            </p>
+            <form id="survey">
+                <fieldset>
+                    <legend>Любимые фильмы и актёры</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="movie">Любимый фильм</label>
+                            <input type="text"
+                                   id="movie"
+                                   name="movie"
+                                   placeholder="Интерстеллар"
+                                   maxlength="100">
+                        </div>
+                        <div class="form-group">
+                            <label for="series">Любимый сериал</label>
+                            <input type="text"
+                                   id="series"
+                                   name="series"
+                                   placeholder="Во все тяжкие"
+                                   maxlength="100">
+                        </div>
+                        <div class="form-group">
+                            <label for="actor">Любимый актёр</label>
+                            <input type="text"
+                                   id="actor"
+                                   name="actor"
+                                   placeholder="Леонардо Ди Каприо"
+                                   maxlength="60">
+                        </div>
+                        <div class="form-group">
+                            <label for="director">Любимый режиссёр</label>
+                            <input type="text"
+                                   id="director"
+                                   name="director"
+                                   placeholder="Кристофер Нолан"
+                                   maxlength="60">
+                        </div>
+                        <div class="form-group">
+                            <label for="movie-count">Сколько фильмов смотрите в месяц?</label>
+                            <input type="number"
+                                   id="movie-count"
+                                   name="movie-count"
+                                   min="0"
+                                   max="100"
+                                   placeholder="10">
+                        </div>
+                        <div class="form-group">
+                            <label for="profile">Ссылка на профиль Кинопоиска</label>
+                            <input type="url"
+                                   id="profile"
+                                   name="profile"
+                                   placeholder="https://www.kinopoisk.ru/">
+                        </div>
+                        <div class="form-group">
+                            <label for="universe">Любимая киновселенная *</label>
+                            <select id="universe"
+                                    name="universe"
+                                    required>
+                                <option value="">Выберите вариант</option>
+                                <option value="marvel">Marvel</option>
+                                <option value="dc">DC</option>
+                                <option value="starwars">Звёздные войны</option>
+                                <option value="harrypotter">Гарри Поттер</option>
+                                <option value="lotr">Властелин колец</option>
+                                <option value="other">Другая</option>
+                                <option value="none">Нет любимой</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="avatar">Загрузите аватарку</label>
+                            <input type="file"
+                                   id="avatar"
+                                   name="avatar"
+                                   accept="image/png,image/jpeg,image/webp">
+                            <small class="hint">Форматы PNG, JPEG, WebP</small>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Любимые жанры</legend>
+                    <p class="hint">Можно выбрать несколько вариантов</p>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="action">
+                            Боевик
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="comedy">
+                            Комедия
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="drama">
+                            Драма
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="horror">
+                            Ужасы
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="science-fiction">
+                            Фантастика
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="fantasy">
+                            Фэнтези
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="thriller">
+                            Триллер
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="detective">
+                            Детектив
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="animation">
+                            Мультфильмы
+                        </label>
+                        <label>
+                            <input type="checkbox"
+                                   name="genre"
+                                   value="romance">
+                            Мелодрама
+                        </label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Где вы предпочитаете смотреть фильмы?</legend>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio"
+                                   name="watch-place"
+                                   value="home">
+                            Дома
+                        </label>
+                        <label>
+                            <input type="radio"
+                                   name="watch-place"
+                                   value="cinema">
+                            В кинотеатре
+                        </label>
+                        <label>
+                            <input type="radio"
+                                   name="watch-place"
+                                   value="friends">
+                            В гостях у друзей
+                        </label>
+                        <label>
+                            <input type="radio"
+                                   name="watch-place"
+                                   value="anywhere">
+                            Где угодно
+                        </label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Дополнительная информация</legend>
+                    <div class="form-grid">
+                        <div class="form-group full-width">
+                            <label for="comment">Ваши пожелания</label>
+                            <textarea id="comment"
+                                      name="comment"
+                                      rows="5"
+                                      maxlength="500"
+                                      placeholder="Расскажите, какие фильмы вы хотели бы увидеть на нашем сайте..."></textarea>
+                        </div>
+                    </div>
+                </fieldset>
+                <div class="form-buttons">
+                    <button type="button" id="survey-button">Отправить анкету</button>
+                    <button type="reset">Очистить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html">
+                Film<span>Space</span>
+            </a>
+        </div>
+        <p>© 2026 FilmSpace</p>
+        <div class="contacts">
+            <a href="https://t.me/username"
+               target="_blank"
+               rel="noopener noreferrer">
+                Контакты  
+            </a>
+        </div>
+    </footer>
+    <script src="js/form.js"></script>
+</body>
+</html>
