@@ -457,3 +457,13 @@ nav ul{flex-wrap:wrap;justify-content:center}
 .card{border-top:3px solid #ff0026;border-radius:16px}.card:hover{background:#262632}
 
 .hero .button:focus-visible,nav a:focus-visible{outline:3px solid white;outline-offset:6px}.hero .button{border-radius:28px}.film-pick{display:block;color:#ff778b;margin:22px 0;font-weight:bold}
+
+#filters {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px clamp(20px,5vw,60px) 0}
+#filters :is(input,select,button) {background:#20202c;color:white;border:1px solid #555568;font:inherit;border-radius:10px;padding:13px 16px}
+#filters input {flex:1 1 240px;min-width:0}
+#filters input::placeholder {color:#bbbccd}
+#filters button {cursor:pointer;background:#ad1231;border-color:transparent}
+#filters output {flex-basis:100%;color:#ddddeb}
+#filters :focus-visible {outline:2px solid #ff778b;outline-offset:3px}
+@media(min-width:769px) and (max-width:1100px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:500px){#filters input{flex-basis:100%}.gallery{padding:24px 20px}}

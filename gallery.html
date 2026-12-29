@@ -44,6 +44,13 @@
 
     <main>
         <h1>Галерея</h1>
+        <form id="filters" hidden role="search">
+            <input type="search" name="query" aria-label="Название фильма" placeholder="Название фильма">
+            <select name="genre" aria-label="Жанр"><option value="">Все жанры</option></select>
+            <button type="reset">Сбросить</button>
+            <output id="matches" aria-live="polite"></output>
+        </form>
+        <script defer src="js/gallery.js"></script>
         <div class="gallery">
             <figure class="gallery-item">
                 <img src="images/original/1.jpg" alt="Постер фильма «Интерстеллар»">
