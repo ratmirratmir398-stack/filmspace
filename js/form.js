@@ -38,3 +38,4 @@ survey.onsubmit = event => {
   el('survey-status').textContent = 'Анкета проверена. Ответы никуда не отправлены.'
 }
 survey.oninput = survey.onreset = () => { el('survey-status').textContent = '' }
+  

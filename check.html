@@ -3,3 +3,4 @@
 <section><iframe title="Переход" src="gallery.html"></iframe><div><h2>Б. Внутренняя ссылка</h2><a href="gallery.html">gallery.html →</a></div></section>
 <section><img id="preview" alt="Обложка недоступна"><div><h2>В. Адрес og:image</h2><p id="address"></p></div></section>
 <script>const url=document.querySelector('meta[property="og:image"]').content;document.getElementById('preview').src=url;document.getElementById('address').textContent=url;for(const s of document.querySelectorAll('section')){const u=s.querySelector('img,iframe').src;fetch(u,{method:'HEAD'}).then(r=>s.querySelector('div').append(' • HTTP '+r.status))}</script></main></body></html>
+  

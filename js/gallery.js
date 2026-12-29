@@ -28,3 +28,4 @@ filters.onsubmit = event => event.preventDefault()
 filters.onreset = () => requestAnimationFrame(update)
 filters.hidden = false
 update()
+  
